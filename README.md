@@ -1,10 +1,12 @@
-## Hi there! 👋
+# Hey! 👋
 
 I'm an **Engineering Lead at [LexisNexis](https://risk.lexisnexis.com/)**, working on Data Services for our [I.C.I.S.](https://www.icis.com/) brand.
 
 ---
 
-### Tech Stack
+## Tech Stack
+
+A list of technology I have used or am currently using:
 
 ###
 
@@ -56,11 +58,9 @@ I'm an **Engineering Lead at [LexisNexis](https://risk.lexisnexis.com/)**, worki
 
 ---
 
-### Tech Radar
+### Curated Tech Lists
 
-Check out my tech radar for a curated list of tools and technologies I'm exploring:
-
-[📡 Tech Radar 2025](RADAR.md)
+[⭐ Curated Tech Lists](https://github.com/pjmagee?tab=stars)
 
 ---
 
@@ -83,12 +83,15 @@ Check out my tech radar for a curated list of tools and technologies I'm explori
 ---
 
 ### Game Helpers
+
 - [**Dota2 Timer Tracker**](https://github.com/pjmagee/dota2-helper) – Built with Avalonia UI/.NET  
 - [**SWTOR Caster**](https://github.com/pjmagee/SWTOR.Caster) – Tool for content creators  
 - [**Heroes of the Storm Hero Relationships**](https://pjmagee.github.io/heroes-of-the-storm-hero-relationships/)
 
 #### Automated Replay Spectator (Heroes of the Storm)
+
 Developed a 24/7 Twitch streaming spectator bot using:
+
 - **AWS S3** – Storing/retrieving replay files  
 - **Twitch API** – Chat interaction and stream control  
 - **Heroes Profile API** – Game/player data  
