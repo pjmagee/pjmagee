@@ -1,6 +1,6 @@
 # Hey! 👋
 
-I'm an **Engineering Lead at [LexisNexis](https://risk.lexisnexis.com/)**, working on Data Services for our [I.C.I.S.](https://www.icis.com/) brand.
+I'm an **Engineering Lead at [LexisNexis](https://risk.lexisnexis.com/)**, working in Data Services for our [I.C.I.S.](https://www.icis.com/) brand.
 
 ---
 
