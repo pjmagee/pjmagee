@@ -87,6 +87,8 @@ I have a few applications hosted on github
   - [Squidex – Headless CMS](https://github.com/Squidex/squidex/commits?author=pjmagee)  
   - [Microsoft Kiota](https://github.com/microsoft/kiota-serialization-json-python/commits?author=pjmagee)  
   - *Security Fix at EA SWTOR Launcher* (reward: a \$10 t-shirt!)
+ 
+<img src="https://raw.githubusercontent.com/pjmagee/blog/07abeb533d614093326d70769723755642e59aee/input/img/Thanks%20EA.jpeg" width="540" />
 
 ---
 
