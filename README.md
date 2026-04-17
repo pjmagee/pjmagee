@@ -94,6 +94,7 @@ I have a few applications hosted on github
 
 ### Game Helpers
 
+- [**Starfield - Complete Planet Survey Mod**](https://www.nexusmods.com/starfield/mods/16493) - A utility mod with over 1000+ downloads
 - [**Dota2 Timer Tracker**](https://github.com/pjmagee/dota2-helper) – Built with Avalonia UI/.NET  
 - [**SWTOR Caster**](https://github.com/pjmagee/SWTOR.Caster) – Tool for content creators  
 - [**Heroes of the Storm Hero Relationships**](https://pjmagee.github.io/heroes-of-the-storm-hero-relationships/)
