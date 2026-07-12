@@ -56,10 +56,10 @@ A list of technology I have used or am currently using:
 
 ---
 
-### Curated Tech Lists
+### Curated GitHub Lists
 
+[🤖 Agent Skills](https://github.com/stars/pjmagee/lists/agent-skills-plugins)  
 [⭐ Curated Tech Lists](https://github.com/pjmagee?tab=stars)
-[🤖 Agent Skills](https://github.com/stars/pjmagee/lists/agent-skills-plugins)
 
 ---
 
