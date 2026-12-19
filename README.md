@@ -1,115 +1,63 @@
-**Engineering Lead at [LexisNexis](https://risk.lexisnexis.com/)**, part of [RELX](https://www.relx.com/). I work for our [I.C.I.S.](https://www.icis.com/) brand.
+# Patrick Magee
 
----
+Engineering Lead at [ICIS](https://www.icis.com/explore/), part of [LexisNexis Risk Solutions](https://risk.lexisnexis.com/), a [RELX](https://www.relx.com/) business.
 
-## Tech Stack
+<p>
+  <a href="https://www.relx.com/"><img src="./icons/relx.svg" height="26" alt="RELX"></a>&nbsp;&nbsp;
+  <a href="https://risk.lexisnexis.com/"><img src="./icons/lexisnexis.svg" height="26" alt="LexisNexis"></a>&nbsp;&nbsp;
+  <a href="https://www.icis.com/explore/"><img src="./icons/icis.png" height="26" alt="ICIS"></a>
+</p>
 
-A list of technology I have used or am currently using:
+## Tech stack
 
-###
+| Area | What I use |
+| --- | --- |
+| Languages and runtimes | Rust, TypeScript, Bun, C# / .NET, Go |
+| Data and containers | MongoDB, PostgreSQL, Docker, Kubernetes |
+| Operating systems | Windows 11, Ubuntu (including WSL), Omarchy, macOS |
+| Development tools | [T3 Code](https://t3.codes/), GitHub Copilot App |
+| AI subscriptions | Grok, OpenAI, Claude |
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="30" alt="apachekafka logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="30" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="30" alt="go logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" height="30" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jetbrains/jetbrains-original.svg" height="30" alt="jetbrains logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" height="30" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="30" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="30" alt="dot-net logo"  />
-</div>
+My T3 Code setup spans a Windows 11 VM, a MacBook Air (M3), and a GEEKOM A9 Max Mini PC AMD. I use the skills in [MageeSoft/agent-skills](https://github.com/MageeSoft/agent-skills) in my day-to-day development.
 
-###
+## Homelab
 
-<div align="left">
-  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Apple-000000?logo=apple&logoColor=white&style=for-the-badge" height="30" alt="apple logo"  />
-  <img width="12" />
-  <img src="https://img.shields.io/badge/Windows-0078D6?logo=windows&logoColor=white&style=for-the-badge" height="30" alt="windows8 logo"  />
-</div>
+### Unraid tower
 
-###
+<img src="./icons/unraid.svg" width="102" alt="Unraid">
 
-<div align="left">
-  <img src="https://raw.githubusercontent.com/pjmagee/pjmagee/refs/heads/main/commander-2024.svg" alt="Dagger Commander 2024" width="90" />
-</div>
+- **Host** — Unraid 7.4.0 on an MSI PRO Z890-P WIFI motherboard, with an Intel Core Ultra 9 285K (24 cores, 24 threads) and 96 GiB of Crucial DDR5 (4 × 24 GiB at 4800 MT/s).
+- **Graphics** — Integrated Intel Graphics and an NVIDIA GeForce RTX 3090 (24 GiB VRAM) on the host. An Intel Arc A310 is passed through to the Windows 11 development VM, which has 8 vCPUs and 16 GiB of RAM.
+- **Storage** — A 4 TB Crucial P3 Plus NVMe drive in a Btrfs pool for app data and VMs. Four 4 TB Crucial BX500 SATA SSDs in a ZFS RAIDZ1 media pool. Unraid boots from USB and uses storage pools exclusively.
+- **Local transcription** — OpenVINO Distil-Whisper Large v3 (INT8) is configured to run on the integrated Intel NPU.
 
----
+The homelab also includes a **GEEKOM A9 Max Mini PC AMD**.
 
-### Curated GitHub Lists
+## Projects
 
-[🤖 Agent Skills](https://github.com/stars/pjmagee/lists/agent-skills-plugins)  
-[⭐ Curated Tech Lists](https://github.com/pjmagee?tab=stars)
+- [MageeSoft](https://github.com/MageeSoft) — long-term projects and developer tools.
+- [MageeSoft-SW](https://github.com/MageeSoft-SW) — Star Wars fan projects, including the [SWTOR Ability Caster Overlay](https://github.com/MageeSoft-SW/starwars-swtor-ability-caster-overlay).
+- [Magaoidh-swg](https://github.com/Magaoidh-swg) — Star Wars Galaxies MMORPG emulation projects.
+- [Heroes Replay](https://github.com/HeroesReplay) — 24/7 automated spectator for Heroes of the Storm. [Twitch](https://www.twitch.tv/saltysadism) · [YouTube](https://www.youtube.com/@SaltySadism) · [Hero relationship graph](https://github.com/HeroesReplay/heroes-of-the-storm-hero-relationships).
+- [Polls Matter](https://github.com/PollsMatter) — AI-powered polls for YouTube, Twitch, and Kick.
 
----
+## Contributions
 
-### Personal Sites
+- [HPCC Systems](https://hpccsystems.com/resources/ecl-extension-for-vs-code-new-features-available-now/) — syntax highlighting, shortcuts, and snippets for the ECL extension in VS Code.
+- [Dagger Inc.](https://github.com/dagger/dagger/commits?author=pjmagee), [Heroes Profile](https://github.com/Heroes-Profile/HeroesProfile.Uploader/commits?author=pjmagee), and [Squidex](https://github.com/Squidex/squidex/commits?author=pjmagee)
+- [Microsoft Kiota](https://github.com/microsoft/kiota-serialization-json-python/commits?author=pjmagee) and [Microsoft Agent Framework](https://github.com/microsoft/agent-framework)
+- [NBuilder](https://github.com/nbuilder/nbuilder/commits?author=pjmagee) and [Microsoft Ajax TypeScript definitions](https://www.npmjs.com/package/@types/microsoft-ajax)
 
-* [My Github Pages](https://github.com/stars/pjmagee/lists/my-github-static-web-pages)  
-* [Magaoidh.pro](https://magaoidh.pro)
+## Awards and milestones
 
---- 
+<p>
+  <a href="https://www.ea.com/security/hall-of-fame"><img src="./icons/ea-security.svg" width="112" valign="middle" alt=""> Electronic Arts Security Hall of Fame</a>
+</p>
 
-### Featured Work
+<p>
+  <img src="./icons/dagger-commander-2024.svg" width="43" valign="middle" alt=""> Dagger Commander 2024
+</p>
 
-- **HPCC Systems**  
-  The [HPCC Systems](https://github.com/hpcc-systems) ECL extension in VSCode (syntax tokenizer, hotkeys, snippets) used in [LexisNexis Data Centers](https://risk.lexisnexis.com/our-technology/hpcc-systems).  
-  *Article highlight*: [ECL Extension for VS Code: New Features](https://hpccsystems.com/resources/ecl-extension-for-vs-code-new-features-available-now/)
+- **3,000+ downloads** on Nexus Mods for [Complete Planet Survey](https://www.nexusmods.com/starfield/mods/16493), my mod for Bethesda Game Studios’ *Starfield*.
 
-- **Other Contributions**  
-  - [Dagger](https://github.com/dagger/dagger/commits?author=pjmagee)  
-  - [NBuilder](https://github.com/nbuilder/nbuilder/commits?author=pjmagee)  
-  - [Heroes Profile Uploader](https://github.com/Heroes-Profile/HeroesProfile.Uploader/commits?author=pjmagee)  
-  - [Squidex – Headless CMS](https://github.com/Squidex/squidex/commits?author=pjmagee)  
-  - [Microsoft Kiota](https://github.com/microsoft/kiota-serialization-json-python/commits?author=pjmagee)  
-  - [Electronic Arts - Hall of Fame](https://www.ea.com/security/hall-of-fame)
-     
-<img src="https://raw.githubusercontent.com/pjmagee/blog/07abeb533d614093326d70769723755642e59aee/input/img/Thanks%20EA.jpeg" width="540" />
-
----
-
-### Game Helpers & Mods
-
-- [**Starfield - Complete Planet Survey Mod**](https://www.nexusmods.com/starfield/mods/16493) - A utility mod with over 1000+ downloads
-- [**Dota2 Timer Tracker**](https://github.com/pjmagee/dota2-helper) – Built with Avalonia UI/.NET  
-- [**SWTOR Caster**](https://github.com/pjmagee/SWTOR.Caster) – Tool for content creators  
-- [**Heroes of the Storm Hero Relationships**](https://pjmagee.github.io/heroes-of-the-storm-hero-relationships/)
-
---- 
-
-### Large Community Projects
-
-- [Microsoft Ajax TS](https://www.npmjs.com/package/@types/microsoft-ajax) - Typed definitions for Microsoft's Ajax, over 5K weekly downloads (showing industry dependency and adoption)
-
-### Automated Replay Spectator (Heroes of the Storm)
-
-Twitch streaming spectator bot using:
-
-Code available at [Heroes Replay](https://github.com/HeroesReplay).
-
-### Polls Matter
-
-AI powered Polls platform integrated with YouTube, Twitch & Kick.  
-Find us over at [PollsMatter](https://github.com/pollsmatter).  
-
-
+[Curated GitHub lists](https://github.com/pjmagee?tab=stars) · [GitHub Pages projects](https://github.com/stars/pjmagee/lists/my-github-static-web-pages)
