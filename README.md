@@ -2,12 +2,6 @@
 
 Engineering Lead at [ICIS](https://www.icis.com/explore/), part of [LexisNexis Risk Solutions](https://risk.lexisnexis.com/), a [RELX](https://www.relx.com/) business.
 
-<p>
-  <a href="https://www.relx.com/"><img src="./icons/relx.svg" height="26" alt="RELX"></a>&nbsp;&nbsp;
-  <a href="https://risk.lexisnexis.com/"><img src="./icons/lexisnexis.svg" height="26" alt="LexisNexis"></a>&nbsp;&nbsp;
-  <a href="https://www.icis.com/explore/"><img src="./icons/icis.png" height="26" alt="ICIS"></a>
-</p>
-
 ## Tech stack
 
 | Area | What I use |
